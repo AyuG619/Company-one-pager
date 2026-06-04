@@ -1,0 +1,218 @@
+{
+  "generated_at": "2026-06-04T17:44:36.497802",
+  "company_profile": {
+    "canonical_name": "Brakes India Private Limited",
+    "short_name": "Brakes India",
+    "country": "India",
+    "sector": "Auto Components",
+    "description": "Brakes India Private Limited is a manufacturer of auto parts and components, including brakes and related systems for passenger and commercial vehicles",
+    "is_listed": false,
+    "ticker": null,
+    "exchange": null,
+    "website": "https://www.brakesindia.com",
+    "wikipedia_url": null,
+    "cin": "U35999TN1962PTC004928",
+    "run_financial_yfinance": false,
+    "run_financial_screener": true,
+    "run_annual_report": true,
+    "run_financial_mca": true,
+    "run_product_scrape": true,
+    "run_web_research": true
+  },
+  "claims": {
+    "total": 21,
+    "verified": 21,
+    "not_found": 0,
+    "items": [
+      {
+        "field_name": "product_9",
+        "value": "Finance & Insurance: Comprise Sundaram Finance, Royal Sundaram General Insurance, Sundaram Home Finance, Sundaram Asset Management Company and Sundaram Finance Holdings.",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Finance & Insurance: Comprise Sundaram Finance, Royal Sundaram General Insurance, Sundaram Home Finance, Sundaram Asset Management Company and Sundaram Finance Holdings.",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "overview_website_0",
+        "value": "Brakes India is promoted by the TSF Group, whose heritage dates back to 1911. The groups interests span the automotive and financial services sectors.",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Brakes India is promoted by the TSF Group, whose heritage dates back to 1911. The groups interests span the automotive and financial services sectors.",
+        "notes": null
+      },
+      {
+        "field_name": "overview_website_3",
+        "value": "Comprise Sundaram Finance, Royal Sundaram General Insurance, Sundaram Home Finance, Sundaram Asset Management Company and Sundaram Finance Holdings.",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Comprise Sundaram Finance, Royal Sundaram General Insurance, Sundaram Home Finance, Sundaram Asset Management Company and Sundaram Finance Holdings.",
+        "notes": null
+      },
+      {
+        "field_name": "product_7",
+        "value": "Auto Components: Comprise Axles India, Brakes India, Wheels India, Turbo Energy Limited, Sundaram Hydraulics, Leggero Composites & Dunes Oman.",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Auto Components: Comprise Axles India, Brakes India, Wheels India, Turbo Energy Limited, Sundaram Hydraulics, Leggero Composites & Dunes Oman.",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "overview_website_1",
+        "value": "Comprise Axles India, Brakes India, Wheels India, Turbo Energy Limited, Sundaram Hydraulics, Leggero Composites & Dunes Oman.",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Comprise Axles India, Brakes India, Wheels India, Turbo Energy Limited, Sundaram Hydraulics, Leggero Composites & Dunes Oman.",
+        "notes": null
+      },
+      {
+        "field_name": "overview_website_7",
+        "value": "Mr. Ramanujam receiving the award for Industrial Relations from Mr. MG Ramachandran, the then Chief Minister of Tamil Nadu",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Mr. Ramanujam receiving the award for Industrial Relations from Mr. MG Ramachandran, the then Chief Minister of Tamil Nadu",
+        "notes": null
+      },
+      {
+        "field_name": "product_8",
+        "value": "Auto Dealerships: Comprise Sundaram Motors, Madras Auto Service & Indian Motor Parts and Accessories (IMPAL).",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Auto Dealerships: Comprise Sundaram Motors, Madras Auto Service & Indian Motor Parts and Accessories (IMPAL).",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "overview_website_2",
+        "value": "Comprise Sundaram Motors, Madras Auto Service & Indian Motor Parts and Accessories (IMPAL).",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Comprise Sundaram Motors, Madras Auto Service & Indian Motor Parts and Accessories (IMPAL).",
+        "notes": null
+      },
+      {
+        "field_name": "overview_website_6",
+        "value": "Mr. Kamaraj turning on the arch drilling machine to signal the start of operations",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Mr. Kamaraj turning on the arch drilling machine to signal the start of operations",
+        "notes": null
+      },
+      {
+        "field_name": "overview_website_4",
+        "value": "Commencement of landscaping after completion of the Padi factory",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Commencement of landscaping after completion of the Padi factory",
+        "notes": null
+      },
+      {
+        "field_name": "overview_website_5",
+        "value": "Mr. TS Rajam escorting Mr. Kamaraj to the factory inauguration",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Mr. TS Rajam escorting Mr. Kamaraj to the factory inauguration",
+        "notes": null
+      },
+      {
+        "field_name": "product_11",
+        "value": "1962: Agreement signifying the formation of Brakes India",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "1962: Agreement signifying the formation of Brakes India",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "product_0",
+        "value": "Over Six Decades: of Rich Legacy and Leadership",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Over Six Decades: of Rich Legacy and Leadership",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "product_12",
+        "value": "1963: Architectural drawing of Padi, Chennai",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "1963: Architectural drawing of Padi, Chennai",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "product_5",
+        "value": "200000: Tons of Iron Castings Capacity",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "200000: Tons of Iron Castings Capacity",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "client_website_Mahindra",
+        "value": "Mahindra",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Client/customer mentioned: Mahindra",
+        "notes": null
+      },
+      {
+        "field_name": "client_website_MAN",
+        "value": "MAN",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Client/customer mentioned: MAN",
+        "notes": null
+      },
+      {
+        "field_name": "product_2",
+        "value": "10000+",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "10000+",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "product_10",
+        "value": "Legacy",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "Legacy",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "product_4",
+        "value": "$910M",
+        "source_url": "https://www.brakesindia.com",
+        "source_name": "Brakes India official website",
+        "confidence": "HIGH",
+        "raw_text": "$910M",
+        "notes": "{\"image_url\": null, \"product_page\": \"https://www.brakesindia.com\"}"
+      },
+      {
+        "field_name": "director_0",
+        "value": "Number Details Name",
+        "source_url": "https://www.indiafilings.com/learn/check-company-registration-status-mca",
+        "source_name": "IndiaFilings (MCA21 data)",
+        "confidence": "HIGH",
+        "raw_text": "Director: Number Details Name",
+        "notes": null
+      }
+    ]
+  }
+}

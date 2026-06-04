@@ -1,0 +1,28 @@
+# HTTP + scraping
+httpx==0.27.0
+beautifulsoup4==4.12.3
+lxml==5.2.2
+
+# Financial data
+yfinance==0.2.40
+
+# LLM
+anthropic==0.28.0
+groq==0.8.0
+
+# Google Gemini — use the NEW SDK (google-genai), NOT the deprecated google-generativeai
+# The old package shows FutureWarning and no longer receives updates.
+google-genai>=0.7.0
+
+# Utilities
+python-dotenv==1.0.1
+tenacity==8.3.0
+rich==13.7.1
+requests==2.31.0
+
+# Data handling
+pandas==2.2.2
+pymupdf==1.24.2
+
+# Rendering
+python-pptx==1.0.2
